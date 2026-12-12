@@ -1,0 +1,37 @@
+<students>
+    <student>
+        <S.no>1</S.no>
+        <name>Allarapu Hrudaya</name>
+        <email>hrudaya@gmail.com</email>
+        <qualification>B.Tech</qualification>
+        <created>15 April 2025</created>
+    </student>
+    <student>
+        <S.no>2</S.no>
+        <name>Jahnavi Allarapu</name>
+        <email>jahn@gmail.com</email>
+        <qualification>B.Tech</qualification>
+        <created>12 May 2020</created>
+    </student>
+    <student>
+        <S.no>3</S.no>
+        <name>Deva Allarapu</name>
+        <email>deva@gmail.com</email>
+        <qualification>ITI</qualification>
+        <created>10 Feb 2015</created>
+    </student>
+    <student>
+        <S.no>4</S.no>
+        <name>Vyshna Meghadri</name>
+        <email>vysh@gmail.com</email>
+        <qualification>MBA</qualification>
+        <created>8 May 2018</created>
+    </student>
+    <student>
+        <S.no>5</S.no>
+        <name>Jyothi Gurija</name>
+        <email>jyoti@gmail.com</email>
+        <qualification>Bsc</qualification>
+        <created>16 Mar 2024</created>
+    </student>
+</students>
